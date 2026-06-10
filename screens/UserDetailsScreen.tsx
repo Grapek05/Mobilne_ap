@@ -18,28 +18,45 @@ export default function UserDetailsScreen({ route }: UserDetailsScreenProps) {
 
     return (
         <View style={styles.container}>
-            <View style={styles.card}>
+            <View style={styles.profileHeader}>
+                <View style={styles.avatar}><Text style={styles.avatarText}>{user.name.charAt(0)}</Text></View>
                 <Text style={styles.name}>{user.name}</Text>
                 <Text style={styles.username}>@{user.username}</Text>
-                <View style={styles.divider} />
+            </View>
 
-                <Text style={styles.detailRow}>📧 Email: <Text style={styles.value}>{user.email}</Text></Text>
-                <Text style={styles.detailRow}>📞 Telefon: <Text style={styles.value}>{user.phone}</Text></Text>
-                <Text style={styles.detailRow}>🌐 Strona WWW: <Text style={styles.value}>{user.website}</Text></Text>
+            <View style={styles.statsContainer}>
+                <View style={styles.statBox}><Text style={styles.statValue}>12</Text><Text style={styles.statLabel}>Posty</Text></View>
+                <View style={styles.statBox}><Text style={styles.statValue}>245</Text><Text style={styles.statLabel}>Znajomi</Text></View>
+                <View style={styles.statBox}><Text style={styles.statValue}>10</Text><Text style={styles.statLabel}>Zadania</Text></View>
+            </View>
+
+            <View style={styles.card}>
+                <Text style={styles.sectionTitle}>Dane kontaktowe</Text>
+                <View style={styles.detailRow}><Text style={styles.icon}>📧</Text><Text style={styles.value}>{user.email}</Text></View>
+                <View style={styles.detailRow}><Text style={styles.icon}>📞</Text><Text style={styles.value}>{user.phone}</Text></View>
+                <View style={styles.detailRow}><Text style={styles.icon}>🌐</Text><Text style={styles.value}>{user.website}</Text></View>
             </View>
         </View>
     );
 }
 
 const styles = StyleSheet.create({
-    container: { flex: 1, padding: 20, backgroundColor: "#f2f2f2" },
-    centered: { flex: 1, justifyContent: "center", alignItems: "center" },
-    infoText: { marginTop: 12, fontSize: 16 },
-    errorText: { fontSize: 16, color: "red" },
-    card: { backgroundColor: "#fff", padding: 24, borderRadius: 16, elevation: 4 },
-    name: { fontSize: 26, fontWeight: "bold", color: "#222" },
-    username: { fontSize: 16, color: "#666", marginBottom: 16 },
-    divider: { height: 1, backgroundColor: "#eee", marginVertical: 16 },
-    detailRow: { fontSize: 16, color: "#444", marginBottom: 10 },
-    value: { fontWeight: "bold", color: "#333" }
+    container: { flex: 1, backgroundColor: "#121212" },
+    centered: { flex: 1, justifyContent: "center", alignItems: "center", backgroundColor: "#121212" },
+    infoText: { marginTop: 12, fontSize: 16, color: "#bbbbbb" },
+    errorText: { fontSize: 16, color: "#cf6679" },
+    profileHeader: { backgroundColor: "#1e1e1e", paddingTop: 60, paddingBottom: 30, alignItems: "center", borderBottomLeftRadius: 32, borderBottomRightRadius: 32, elevation: 6 },
+    avatar: { width: 100, height: 100, borderRadius: 50, backgroundColor: "#bb86fc", justifyContent: "center", alignItems: "center", marginBottom: 16, borderWidth: 4, borderColor: "#121212" },
+    avatarText: { fontSize: 40, fontWeight: "bold", color: "#121212" },
+    name: { fontSize: 28, fontWeight: "900", color: "#ffffff", marginBottom: 4 },
+    username: { fontSize: 16, color: "#03dac6", fontWeight: "bold" },
+    statsContainer: { flexDirection: "row", justifyContent: "space-around", paddingVertical: 24, paddingHorizontal: 16 },
+    statBox: { alignItems: "center", backgroundColor: "#1e1e1e", paddingVertical: 16, paddingHorizontal: 24, borderRadius: 16, width: "30%" },
+    statValue: { fontSize: 22, fontWeight: "bold", color: "#ffffff", marginBottom: 4 },
+    statLabel: { fontSize: 12, color: "#bbbbbb", textTransform: "uppercase", fontWeight: "600" },
+    card: { backgroundColor: "#1e1e1e", padding: 24, marginHorizontal: 20, borderRadius: 20, elevation: 4 },
+    sectionTitle: { fontSize: 18, fontWeight: "bold", color: "#bb86fc", marginBottom: 16 },
+    detailRow: { flexDirection: "row", alignItems: "center", marginBottom: 16 },
+    icon: { fontSize: 20, marginRight: 16, width: 24, textAlign: "center" },
+    value: { fontSize: 16, fontWeight: "500", color: "#dddddd" }
 });

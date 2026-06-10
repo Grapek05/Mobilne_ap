@@ -76,9 +76,9 @@ export default function ApiPostsScreen({ navigation }: ApiPostsScreenProps) {
 }
 
 const styles = StyleSheet.create({
-    container: { flex: 1, backgroundColor: "#f2f2f2", paddingTop: 20 },
-    header: { fontSize: 20, fontWeight: "bold", marginHorizontal: 12, marginBottom: 12, color: "#333" },
-    centered: { flex: 1, justifyContent: "center", alignItems: "center", padding: 20 },
-    infoText: { marginTop: 12, fontSize: 16, color: "#666" },
-    errorText: { fontSize: 16, color: "red", textAlign: "center", fontWeight: "bold" },
+    container: { flex: 1, backgroundColor: "#121212", paddingTop: 20 },
+    header: { fontSize: 20, fontWeight: "bold", marginHorizontal: 12, marginBottom: 12, color: "#ffffff" },
+    centered: { flex: 1, justifyContent: "center", alignItems: "center", padding: 20, backgroundColor: "#121212" },
+    infoText: { marginTop: 12, fontSize: 16, color: "#bbbbbb" },
+    errorText: { fontSize: 16, color: "#cf6679", textAlign: "center", fontWeight: "bold" },
 });

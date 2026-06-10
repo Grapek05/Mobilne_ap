@@ -12,7 +12,7 @@ export default function ListItem({ event, onPress }: ListItemProps) {
       onPress={onPress}
       style={({ pressed }) => [
         styles.container,
-        { backgroundColor: isWorkshop ? "#e8f5e9" : "#ffffff" }, // Zmiana koloru
+        { backgroundColor: isWorkshop ? "#1e2b22" : "#1e1e1e" }, // Zmiana koloru
         pressed && { opacity: 0.7 }
       ]}
     >
@@ -30,12 +30,12 @@ export default function ListItem({ event, onPress }: ListItemProps) {
 }
 
 const styles = StyleSheet.create({
-  container: { padding: 16, marginHorizontal: 12, marginVertical: 8, borderRadius: 12, elevation: 4, shadowColor: "#000", shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.1, shadowRadius: 4 },
+  container: { padding: 16, marginHorizontal: 12, marginVertical: 8, borderRadius: 12, elevation: 4, shadowColor: "#000", shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.3, shadowRadius: 4 },
   headerRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginBottom: 4 },
-  title: { fontSize: 18, fontWeight: "bold", color: "#333", flex: 1 },
-  categoryBadge: { backgroundColor: "#e3f2fd", color: "#1565c0", paddingHorizontal: 8, paddingVertical: 4, borderRadius: 12, fontSize: 12, fontWeight: "bold", overflow: "hidden" },
-  speaker: { fontSize: 14, color: "#666", marginBottom: 8, fontStyle: "italic" },
+  title: { fontSize: 18, fontWeight: "bold", color: "#ffffff", flex: 1 },
+  categoryBadge: { backgroundColor: "#332940", color: "#bb86fc", paddingHorizontal: 8, paddingVertical: 4, borderRadius: 12, fontSize: 12, fontWeight: "bold", overflow: "hidden" },
+  speaker: { fontSize: 14, color: "#bbbbbb", marginBottom: 8, fontStyle: "italic" },
   detailsRow: { flexDirection: "row", justifyContent: "space-between" },
-  location: { fontSize: 12, color: "#4A90E2", fontWeight: "600" },
-  date: { fontSize: 12, color: "#777" }
+  location: { fontSize: 12, color: "#03dac6", fontWeight: "600" },
+  date: { fontSize: 12, color: "#9e9e9e" }
 });

@@ -16,11 +16,13 @@ const styles = StyleSheet.create({
   container: {
     padding: 20,
     paddingTop: 50, // Dodany margines na górny pasek telefonu
-    backgroundColor: "#4A90E2",
+    backgroundColor: "#1e1e1e",
     alignItems: 'center',
+    borderBottomWidth: 1,
+    borderBottomColor: "#333333",
   },
   title: {
-    color: "white",
+    color: "#bb86fc",
     fontSize: 20,
     fontWeight: "bold",
   },
